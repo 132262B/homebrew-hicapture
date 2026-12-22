@@ -1,6 +1,6 @@
 cask "hicapture" do
-  version "1.1.8"
-  sha256 "9ad0971a797764f96e8164dfc47a2719062e930f17cb852127f67f3ee8fed1a2"
+  version "1.1.9"
+  sha256 "ae5eb1a7e284efd8a3160d11bac0df376cce91d7fe67a6171e40fe6b4cee1367"
 
   url "https://hi-capture.com/assets/releases/hicapture-#{version}-macos.zip"
   name "HiCapture"
