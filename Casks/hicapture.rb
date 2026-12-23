@@ -1,6 +1,6 @@
 cask "hicapture" do
-  version "1.1.9"
-  sha256 "ae5eb1a7e284efd8a3160d11bac0df376cce91d7fe67a6171e40fe6b4cee1367"
+  version "1.1.10"
+  sha256 "f077a5bb42670efcc18a91c56848268bcf158f144e6dc186c916d8c79c64770f"
 
   url "https://hi-capture.com/assets/releases/hicapture-#{version}-macos.zip"
   name "HiCapture"
@@ -21,6 +21,7 @@ cask "hicapture" do
   zap trash: [
     "~/Library/Application Support/com.flate.hicapture",
     "~/Library/Caches/com.flate.hicapture",
+    "~/Library/Logs/com.flate.hicapture",
     "~/Library/Saved Application State/com.flate.hicapture.savedState",
     "~/Library/WebKit/com.flate.hicapture",
   ]
